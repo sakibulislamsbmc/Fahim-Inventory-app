@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="65%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="url(#bg)" />
+  <circle cx="430" cy="80" r="110" fill="#ffffff" fill-opacity="0.12" />
+  <circle cx="80" cy="440" r="85" fill="#ffffff" fill-opacity="0.12" />
+  <!-- Shop awning -->
+  <path d="M126 196 L150 132 H362 L386 196 Z" fill="#ffffff" />
+  <path d="M126 196 C126 222 152 238 178 238 C204 238 220 222 220 196 C220 222 236 238 256 238 C276 238 292 222 292 196 C292 222 308 238 334 238 C360 238 386 222 386 196 Z" fill="#e6fffa" />
+  <!-- Awning stripes -->
+  <path d="M188 132 L176 196 H220 L224 132 Z" fill="#0f766e" fill-opacity="0.22" />
+  <path d="M288 132 L292 196 H336 L324 132 Z" fill="#0f766e" fill-opacity="0.22" />
+  <!-- Shop body -->
+  <rect x="148" y="230" width="216" height="150" rx="16" fill="#ffffff" />
+  <!-- Ledger / door accent -->
+  <rect x="174" y="262" width="76" height="90" rx="10" fill="#0f766e" />
+  <line x1="189" y1="286" x2="235" y2="286" stroke="#ffffff" stroke-width="7" stroke-linecap="round" />
+  <line x1="189" y1="308" x2="235" y2="308" stroke="#5eead4" stroke-width="7" stroke-linecap="round" />
+  <line x1="189" y1="330" x2="220" y2="330" stroke="#ffffff" stroke-width="7" stroke-linecap="round" />
+  <!-- Window / coin chart -->
+  <rect x="268" y="262" width="70" height="58" rx="10" fill="#ccfbf1" />
+  <rect x="280" y="294" width="11" height="16" rx="3" fill="#0f766e" />
+  <rect x="297" y="283" width="11" height="27" rx="3" fill="#14b8a6" />
+  <rect x="314" y="274" width="11" height="36" rx="3" fill="#0f766e" />
+  <!-- Door base step -->
+  <rect x="130" y="372" width="252" height="18" rx="9" fill="#e6fffa" />
+</svg>

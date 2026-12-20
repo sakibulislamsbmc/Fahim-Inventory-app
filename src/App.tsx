@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from 'react';
 import { DailyTab } from './components/DailyTab';
 import { ExpiryTab } from './components/ExpiryTab';
 import { HomeTab } from './components/HomeTab';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { PaperOverlay } from './components/PaperOverlay';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { RemitTab } from './components/RemitTab';
 import { SettingsTab } from './components/SettingsTab';
 import { makeT } from './i18n';
@@ -253,9 +255,12 @@ export default function App() {
           </b>
           <small>{t('loc')}</small>
         </div>
-        <button type="button" className="btn g hdr-lang" onClick={handleToggleLang}>
-          {t('lb')}
-        </button>
+        <div className="hdr-actions">
+          <PWAInstallButton t={t} variant="header" />
+          <button type="button" className="btn g hdr-lang" onClick={handleToggleLang}>
+            {t('lb')}
+          </button>
+        </div>
       </header>
 
       <main className="app-main noprint">
@@ -378,6 +383,8 @@ export default function App() {
         remitTo={remitTo}
         onClose={() => setPaperMode(null)}
       />
+
+      <OfflineIndicator t={t} />
     </>
   );
 }

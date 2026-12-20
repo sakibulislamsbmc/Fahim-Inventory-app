@@ -2,6 +2,7 @@ import { ChangeEvent, useState } from 'react';
 import { TKey } from '../i18n';
 import { AppData } from '../types';
 import { resizeLogoToDataUrl } from '../utils';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface SettingsTabProps {
   t: (k: TKey) => string;
@@ -119,6 +120,8 @@ export function SettingsTab({
           <div className={`notice ${notice.isErr ? 'err' : ''}`}>{notice.text}</div>
         )}
       </div>
+
+      <PWAInstallButton t={t} variant="card" />
     </>
   );
 }
