@@ -1,0 +1,6 @@
+{
+  "name": "দোকান হিসাব",
+  "description": "Bangla and English shop manager app for daily cash and Shabaka sales ledger with printable memo, product expiry tracker with bulk paste, and Saudi riyal to Bangladesh remittance tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
